@@ -1,0 +1,172 @@
+:root{
+    --primary-color: #ff7a7aff;
+    --secondary-color: #38cc8cff;
+    --style-color: #6055a5ff;
+    --style-color-two: #3e3c49ff;
+    --style-color-three: #b9b6d3ff;
+}
+
+body, main{
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    font-size: 16px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-image: url(images/bg-intro-desktop.png);
+    background-color: var(--primary-color);
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+    gap: 70px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 30px;
+    width: 450px;
+    border-radius: 8px;
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.4);
+}
+
+.form a{
+    color: var(--primary-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.form ::placeholder{
+    font-weight: 800;
+    
+}
+
+/* form.submitted input:invalid {
+  border-color: red;
+} */
+
+input{
+    margin: 10px;
+    padding: 18px;
+    border-radius: 5px;  
+    
+}
+
+input[type="text"], 
+input[type="email"],
+input[type="password"]{
+    border: 1px solid var(--style-color-three);
+    font-weight: 600;
+}
+
+input[type="submit"]{
+    color: white;
+    background-color: var(--secondary-color);
+    cursor: pointer;
+    border: none;
+    text-transform: uppercase;
+    font-size: 1rem;
+    padding: 16px;
+    box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.6);
+}
+
+
+.learn_to_code{
+    color: white;
+    font-size: 1.2rem;
+    width: 600px;
+}
+
+.learn_to_code p{
+    line-height: 1.5;
+}
+
+.learn_to_code h1{
+    font-size: 3.5rem;
+    font-weight:800;
+}
+
+.try{
+    text-align: center;
+    background-color: var(--style-color);
+    color: white;
+    padding: 4px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 8px 5px rgba(0, 0, 0, 0.3)
+}
+
+.text{
+    font-size: .65rem;
+    text-align: center;
+    color: var(--style-color-three);
+}
+
+@media(max-width: 37em) {
+
+  
+    .container{
+        display: block;
+        align-items: center;
+        
+    }
+
+    .learn_to_code{
+        width: 100%;
+        
+    }
+
+    .form form{
+        width: 80%;
+        margin-bottom: 32px;
+        padding: 30px;
+        
+    }
+
+    .try{
+        padding: .75em;
+        width: 90%;
+    }
+
+ 
+
+    .learn_to_code p{
+        text-align: center;
+        margin-bottom: 3.5em;
+    }
+
+    .learn_to_code h1{
+        text-align: center;
+        font-size: 2em;
+    }
+
+    .text{
+        text-align: center;
+        
+    }
+
+    input[type="text"]{
+        margin: 10px 0;
+    }
+
+    input[type="email"]{
+        margin: 10px 0;
+    }
+
+    input[type="password"]{
+        margin: 10px 0;
+    }
+
+    input[type="submit"]{
+        margin: 10px 0;
+    }
+}
+
+
+
